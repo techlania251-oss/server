@@ -1,0 +1,16 @@
+{
+  "name": "ecomee-email-server",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^7.0.10",
+    "mongodb": "^6.12.0"
+  }
+}
